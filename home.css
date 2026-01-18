@@ -1,0 +1,74 @@
+body{
+    
+    background-image: url(bg.jpg);
+}
+.tit{
+    background-color: rgba(44, 42, 42, 0.774);
+    color: aliceblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 10px;
+
+}
+.bb{
+    display: flex;
+    justify-content: space-between;
+}
+.bbb{
+    background-color: rgba(44, 42, 42, 0.774);
+    color: aliceblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 10px;
+}
+.imm{
+    border-radius: 10px;
+}
+.ic{
+    display: flex;
+}
+.im {
+    margin-left: 30px;   
+}
+.sb{
+    display: flex;
+    background-color: rgba(44, 42, 42, 0.774);
+    color: aliceblue;
+    justify-content: space-between;
+     border-radius: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.bt{
+    display: flex;
+    justify-content: space-between;
+}
+.h{
+    background-color: rgba(44, 42, 42, 0.774);
+    color: aliceblue;
+     border-radius: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.ll{
+    border-radius: 10px;
+}
+.m{
+    background-color: rgba(44, 42, 42, 0.774);
+    color: aliceblue;
+     border-radius: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.lll{
+    border-radius: 10px;
+}
+.bb h4{
+    background-color: rgba(124, 38, 124, 0.808);
+    border-radius: 10px;
+}
+.sb h4{
+    background-color: rgba(124, 38, 124, 0.808);
+    border-radius: 10px;
+}
+.bt h4{
+    background-color: rgba(124, 38, 124, 0.808);
+    border-radius: 10px;
+}
